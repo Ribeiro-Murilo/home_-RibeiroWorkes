@@ -3,7 +3,7 @@ export interface RouteParams {
   readonly projectId: string;
 }
 
-export type RoutePathname = '/' | '/project/:projectId' | '/nextcloud' | '/proxmox' | '*';
+export type RoutePathname = '/' | '/project/:projectId' | '/nextcloud' | '/proxmox' | '/note' | '*';
 
 export interface NavigationItem {
   readonly label: string;
@@ -21,6 +21,7 @@ export interface BreadcrumbItem {
 export const PROJECT_ROUTES = {
   nextcloud: '/nextcloud',
   proxmox: '/proxmox',
+  note: '/note',
   home: '/'
 } as const;
 

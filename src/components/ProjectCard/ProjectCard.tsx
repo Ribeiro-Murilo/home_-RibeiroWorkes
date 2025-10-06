@@ -24,6 +24,8 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
         return PROJECT_ROUTES.nextcloud;
       case 2:
         return PROJECT_ROUTES.proxmox;
+      case 3:
+        return PROJECT_ROUTES.note;
       default:
         return PROJECT_ROUTES.home;
     }

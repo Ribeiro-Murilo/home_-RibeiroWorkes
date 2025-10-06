@@ -10,7 +10,7 @@ export interface Project {
   readonly status?: ProjectStatus;
 }
 
-export type ProjectCategory = 'cloud' | 'infrastructure' | 'development' | 'monitoring';
+export type ProjectCategory = 'cloud' | 'infrastructure' | 'development' | 'monitoring' | 'NoteInfo';
 
 export type ProjectStatus = 'active' | 'maintenance' | 'beta' | 'deprecated';
 
@@ -48,8 +48,15 @@ export interface Domain {
 export interface TechnologyInfo {
   readonly name: string;
   readonly description: string;
-  readonly category: 'frontend' | 'backend' | 'infrastructure' | 'devops';
+  readonly category: 'frontend' | 'backend' | 'infrastructure' | 'devops' | 'NoteInfo';
 }
+
+export interface NoteInfo {
+  readonly name: string;
+  readonly description: string;
+  readonly category: 'NoteInfo';
+}
+
 
 // Utility types for better type safety
 export type ThemeColor = 'primary' | 'secondary' | 'success' | 'warning' | 'danger' | 'info';

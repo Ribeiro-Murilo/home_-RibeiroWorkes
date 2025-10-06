@@ -17,6 +17,21 @@ export const PROJECTS: readonly Project[] = [
     status: "active"
   },
   {
+    id: 3,
+    title: "Note",
+    description: "O HedgeDoc facilita a criação e colaboração em documentos Markdown de forma simples, segura e integrada — funcionando como um “Google Docs para Markdown”, mas open source e auto-hospedado.",
+    link: "https://note.ribeiroworkes.com",
+    features: [
+      "Edição colaborativa em tempo real",
+      "Visualização instantânea", 
+      "Histórico e controle de versões",
+      "Autenticação e permissões"
+    ] as const,
+    icon: "📝",
+    category: "NoteInfo", 
+    status: "active"
+  },
+  {
     id: 2,
     title: "Proxmox",
     description: "Interface de gerenciamento do servidor doméstico. Virtualização completa com containers LXC e VMs para diversos serviços e experimentos.",
@@ -47,6 +62,11 @@ export const INFRASTRUCTURE_INFO: InfrastructureInfo = {
       name: "proxmox.ribeiroworkes.com", 
       url: "https://proxmox.ribeiroworkes.com",
       service: "Proxmox"
+    },
+    {
+      name: "note.ribeiroworkes.com",
+      url: "https://note.ribeiroworkes.com",
+      service: "Note"
     }
   ] as const
 } as const;
@@ -61,6 +81,11 @@ export const TECHNOLOGIES: readonly TechnologyInfo[] = [
     name: "Terraform para IaC", 
     description: "Infrastructure as Code",
     category: "infrastructure"
+  },
+  {
+    name: "Note",
+    description: "Plataforma de documentação colaborativa",
+    category: "NoteInfo"
   },
   {
     name: "NextCloud & Collabora",
